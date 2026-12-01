@@ -6,6 +6,7 @@
       swayimg.imagelist.order = "mtime"
       swayimg.imagelist.reverse = true
       swayimg.imagelist.adjacent = true
+      swayimg.text.visible = false
       swayimg.text.font = "Iosevka NF"
       swayimg.text.size = 16
       swayimg.format_conf = {

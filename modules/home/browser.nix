@@ -11,5 +11,8 @@
     };
   };
 
-  home.packages = with pkgs; [ tor-browser ];
+  home.packages = with pkgs; [ 
+    ungoogled-chromium
+    tor-browser 
+  ];
 }

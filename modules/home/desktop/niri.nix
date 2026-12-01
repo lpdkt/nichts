@@ -153,8 +153,8 @@
         action.spawn = "fuzzel";
       };
       "Mod+E" = {
-        hotkey-overlay.title = "Open File Manager: thunar";
-        action.spawn = "thunar";
+        hotkey-overlay.title = "Open File Manager: Nautilus";
+        action.spawn = "nautilus";
       };
       "Mod+W" = {
         hotkey-overlay.title = "Open Browser: librewolf";

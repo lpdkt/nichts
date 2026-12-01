@@ -9,10 +9,8 @@
   ];
 
   home.packages = with pkgs; [
-    thunar
-    thunar-volman
-    xfconf
-    tumbler
+    nautilus
+    file-roller
     ffmpegthumbnailer
     libnotify
     gnome-keyring

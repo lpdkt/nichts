@@ -24,7 +24,7 @@ text editor: `neovim` \
 application launcher: `fuzzel` \
 bar: `noctalia` \
 browser: `librewolf` \
-file manager: `yazi & thunar` \
+file manager: `yazi & nautilus` \
 notifications: `noctalia` \
 video player: `mpv` \
 image viewer: `swayimg` \

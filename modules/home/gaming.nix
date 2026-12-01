@@ -4,9 +4,9 @@
     prismlauncher
     olympus
     lutris
+    wine
     winetricks
     protonup-qt
-    wine
     (retroarch.withCores (
       cores: with cores; [
         mgba

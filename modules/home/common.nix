@@ -10,7 +10,7 @@
       NIXOS_OZONE_WL = 1;
       MOZ_ENABLE_WAYLAND = 1;
     };
-    stateVersion = "26.05";
+    stateVersion = "27.05";
   };
 
   nix.gc = {
@@ -52,6 +52,7 @@
     nixfmt
     treefmt
     deadnix
+    nh
 
     # cli
     python3
@@ -75,5 +76,6 @@
     gparted
     duf
     yt-dlp
+    gallery-dl
   ];
 }

@@ -28,6 +28,7 @@
       gui.enable = true;
     };
     gvfs.enable = true;
+    udisks2.mountOnMedia = true;
     printing = {
       enable = true;
       drivers = [ pkgs.cnijfilter2 ];
